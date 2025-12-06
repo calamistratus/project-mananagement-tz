@@ -1,0 +1,8 @@
+services:
+  main:
+    build: .
+    env_file:
+      - .env
+    ports:
+      - '${PYTHON_PORT_OUTER}:${PYTHON_PORT_INNTER}'
+    container_name: ${PYTHON_CONTAINER_NAME}
